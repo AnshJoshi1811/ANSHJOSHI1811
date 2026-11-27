@@ -3,46 +3,22 @@
 
 **Cloud-Native Engineer | Go Backend Developer**
 
-I build cloud tooling, backend services, and developer-focused systems. My work spans cloud infrastructure, automation, containerized environments, and system design.
+Building backend systems, cloud tools, and automation.
 
 [Portfolio](https://itsansh.space) · [LinkedIn](https://www.linkedin.com/in/anshjoshi1811/) · [Email](mailto:anshsjoshi07@gmail.com)
 
 ---
 
-## Featured work
+### Tech Stack
 
-### [GCP Cloud Simulator](https://github.com/AnshJoshi1811/gcp-cloud-simulator)
-A local cloud simulator for experimenting with GCP-style services and Terraform workflows.
+**Languages:** Go · Python · C/C++
 
-**Tech:** Python · FastAPI · Docker · React · TypeScript · Terraform
+**Cloud & DevOps:** AWS · Azure · Docker · Kubernetes · Terraform · Jenkins
 
-### [MiniCloud](https://github.com/AnshJoshi1811/minicloud)
-A local AWS service emulator focused on infrastructure workflows and Terraform-based experimentation.
+**Backend:** REST APIs · PostgreSQL · System Design
 
-**Tech:** Python · Docker · AWS APIs · Terraform
+### Featured Projects
 
-### [System Design Labs](https://github.com/AnshJoshi1811/SystemDesign)
-Interactive labs for understanding core system design concepts, including scaling, rate limiting, consistent hashing, and URL shortening.
-
-**Tech:** TypeScript · React · Vite
-
----
-
-## Technical focus
-
-- **Languages:** Go, Python, C/C++
-- **Cloud & infrastructure:** AWS, Azure, Docker, Kubernetes, Terraform, Linux
-- **Backend & data:** REST APIs, PostgreSQL, MySQL, MongoDB
-- **Automation & delivery:** Jenkins, GitHub Actions, Prometheus, ELK
-
-## Currently exploring
-
-Go backend development, concurrency, Kubernetes, distributed systems, and cloud-native architecture.
-
----
-
-## Connect
-
-- Website: https://itsansh.space
-- LinkedIn: https://www.linkedin.com/in/anshjoshi1811/
-- Email: anshsjoshi07@gmail.com
+- [GCP Cloud Simulator](https://github.com/AnshJoshi1811/gcp-cloud-simulator) — Local GCP simulation.
+- [MiniCloud](https://github.com/AnshJoshi1811/minicloud) — Local AWS emulation.
+- [System Design Labs](https://github.com/AnshJoshi1811/SystemDesign) — Interactive system design concepts.
