@@ -1,20 +1,48 @@
+
 # Ansh Joshi
 
-👋 Hello! I'm Ansh Joshi,Welcome to my GitHub profile!
+**Cloud-Native Engineer | Go Backend Developer**
 
-## Skills
+I build cloud tooling, backend services, and developer-focused systems. My work spans cloud infrastructure, automation, containerized environments, and system design.
 
-- **Languages:** C, C++, PHP, JavaScript,Go lang.
-- **Databases:** MySQL, MongoDB, MariaDB, DBMS.
-- **Cloud:** AWS: S3, EC2, IAM, EBS, RDS.
-- **Framework Libraries:** JQuery, ReactJS, Redux, Express, Node.js.
-- **Web Skills:** HTML5, CSS3, Bootstrap, TailWind, MaterialUI, Responsive Design.
-- **Course Work:** OOPS, Data Structures, DBMS.
+[Portfolio](https://itsansh.space) · [LinkedIn](https://www.linkedin.com/in/anshjoshi1811/) · [Email](mailto:anshsjoshi07@gmail.com)
 
-## Contact Me
+---
 
-- Email: anshsjoshi@outlook.com
-- LinkedIn: [linkedin.com/in/Ansh-Joshi](https://linkedin.com/in/Ansh-Joshi)
-- Portfolio: [anshjoshi.vercel.app](https://anshjoshi.vercel.app)
+## Featured work
 
-Feel free to reach out if you have any questions, collaboration opportunities, or just want to connect! 
+### [GCP Cloud Simulator](https://github.com/AnshJoshi1811/gcp-cloud-simulator)
+A local cloud simulator for experimenting with GCP-style services and Terraform workflows.
+
+**Tech:** Python · FastAPI · Docker · React · TypeScript · Terraform
+
+### [MiniCloud](https://github.com/AnshJoshi1811/minicloud)
+A local AWS service emulator focused on infrastructure workflows and Terraform-based experimentation.
+
+**Tech:** Python · Docker · AWS APIs · Terraform
+
+### [System Design Labs](https://github.com/AnshJoshi1811/SystemDesign)
+Interactive labs for understanding core system design concepts, including scaling, rate limiting, consistent hashing, and URL shortening.
+
+**Tech:** TypeScript · React · Vite
+
+---
+
+## Technical focus
+
+- **Languages:** Go, Python, C/C++
+- **Cloud & infrastructure:** AWS, Azure, Docker, Kubernetes, Terraform, Linux
+- **Backend & data:** REST APIs, PostgreSQL, MySQL, MongoDB
+- **Automation & delivery:** Jenkins, GitHub Actions, Prometheus, ELK
+
+## Currently exploring
+
+Go backend development, concurrency, Kubernetes, distributed systems, and cloud-native architecture.
+
+---
+
+## Connect
+
+- Website: https://itsansh.space
+- LinkedIn: https://www.linkedin.com/in/anshjoshi1811/
+- Email: anshsjoshi07@gmail.com
